@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Lasri Sihotang</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <style>
+      .profile-image {
+        margin-top: -60px; /* Menarik gambar ke atas */
+        width: 120px;
+        height: 120px;
+        object-fit: cover; /* Memastikan gambar tidak gepeng */
+      }
+    </style>
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Portofolio</a>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="card shadow-lg border-0">
+            <div class="card-body text-center p-5">
+              <img src="lasri.jpg" class="img-fluid rounded-circle border border-3 border-white shadow-sm profile-image" alt="Foto Lasri Sihotang" />
+
+              <h3 class="card-title mt-3">Lasri Everyday Sihotang</h3>
+              <p class="card-text text-secondary mb-4">Mahasiswa | Teknik Informatika</p>
+
+              <p class="card-text text-justify">
+                Saya adalah seorang mahasiswa Jurusan Teknik Informatika yang saat ini telah memasuki semester 7. Selama menempuh pendidikan, saya aktif mengembangkan diri melalui berbagai kegiatan, salah satunya dengan mengikuti program
+                MBKM Kampus Mengajar. Dalam program tersebut, saya berperan sebagai pendamping guru di SMP Swasta Awal Karya Pembangunan selama satu semester. Selain itu, saya juga melaksanakan praktik kerja lapangan (PKL) di SMK Pemda
+                Lubuk Pakam, di mana saya mengajar dasar-dasar pemrograman kepada siswa. Pengalaman tersebut memperkaya keterampilan saya dalam bidang teknologi, komunikasi, dan pengajaran.
+              </p>
+
+              <button type="button" class="btn btn-outline-success mt-3" data-bs-toggle="modal" data-bs-target="#sertifikatModal"><i class="bi bi-patch-check-fill"></i> Lihat Sertifikat MBKM</button>
+
+              <hr class="my-4" />
+
+              <p class="text-secondary">Hubungi saya melalui:</p>
+              <div class="d-flex justify-content-center gap-3">
+                <a href="https://www.linkedin.com/in/lasri-everyday-sihotang-431578286/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg"><i class="bi bi-linkedin"></i></a>
+
+                <a href="https://github.com/lasriev" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-lg"><i class="bi bi-github"></i></a>
+
+                <a href="https://www.instagram.com/lasri_sihotang/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-lg"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="sertifikatModal" tabindex="-1" aria-labelledby="sertifikatModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="sertifikatModalLabel">Sertifikat Kampus Mengajar</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center">
+            <img src="sertifikat-mbkm.jpg" class="img-fluid" alt="Sertifikat MBKM" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
